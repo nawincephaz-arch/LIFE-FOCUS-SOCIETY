@@ -1,0 +1,8 @@
+{
+  "name": "Life Focus Society",
+  "description": "A calm and respectful Christian community platform for spiritual growth, private prayer requests, and community engagement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
